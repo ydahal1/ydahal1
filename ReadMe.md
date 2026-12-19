@@ -6,8 +6,8 @@
 
 
  
-I started a new business making yachts in my attic this year...the sails are going through the roof
+I accidentally drank a bottle of invisible ink. Now I’m in hospital, waiting to be seen.
  
 [ 
-Thu Dec 17 00:22:09 UTC 2026
+Fri Dec 18 00:22:53 UTC 2026
  ]
