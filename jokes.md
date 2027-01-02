@@ -1,6 +1,6 @@
  
-There’s a new type of broom out, it’s sweeping the nation.
+There's not really any training for garbagemen. They just pick things up as they go.
  
 [ 
-Fri Jan  1 00:25:37 UTC 2027
+Sat Jan  2 00:21:16 UTC 2027
  ]
